@@ -1,4 +1,16 @@
+<div align="center">
+
 # Raniel Island
+
+**A customizable desktop island and Control Center for KDE Plasma.**
+
+![Platform](https://img.shields.io/badge/Platform-Wayland-2563EB?style=for-the-badge) ![Technology](https://img.shields.io/badge/Technology-QML-E63946?style=for-the-badge)
+
+[Releases](https://github.com/avraniel/Raniel-Island/releases) · [Issues](https://github.com/avraniel/Raniel-Island/issues)
+
+</div>
+
+---
 
 A customizable desktop island and Control Center for **Arch Linux / KDE Plasma on Wayland**, built with [Quickshell](https://quickshell.org/) and QML. **Version 1.6.11** (release candidate).
 
